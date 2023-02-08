@@ -23,7 +23,7 @@
   <details>
     <summary>📚 Handbook</summary>
     <ul>
-      <li><a href="/MSW">Mock Service Worker</a></li>
+      <li><a href="https://github.com/dnd-side-project/dnd-8th-9-frontend/wiki/MSW">Mock Service Worker</a></li>
     </ul>
   </details>
   <details>
