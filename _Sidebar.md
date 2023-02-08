@@ -23,7 +23,7 @@
   <details>
     <summary>📚 Handbook</summary>
     <ul>
-      <li><a href="#">example 1</a></li>
+      <li><a href="/MSW">Mock Service Worker</a></li>
     </ul>
   </details>
   <details>
